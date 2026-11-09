@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="25dp"
+    android:background="@drawable/card_rectangle_rounded"
+    android:backgroundTint="@color/gray_50"
+    android:gravity="center_horizontal"
+    android:layout_gravity="center"
+    android:orientation="vertical"
+    android:padding="15dp">
+
+    <ImageView
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_marginBottom="10dp"
+        android:src="@drawable/ic_logout"
+        app:tint="@color/red_600" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="10dp"
+        android:text="Đăng xuất?"
+        android:textColor="@color/red_600"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="15dp"
+        android:text="Bạn có chắc chắn muốn đăng xuất và sử dụng với tư cách là khách không?"
+        android:textAlignment="center"
+        android:textColor="@color/gray_800"
+        android:textSize="15sp" />
+
+    <Button
+        android:id="@+id/b_dx_dangXuat"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:backgroundTint="@color/red_600"
+        android:minWidth="0dp"
+        android:minHeight="0dp"
+        android:padding="10dp"
+        android:text="Đăng xuất"
+        android:textColor="@color/red_50"
+        android:textSize="15sp"
+        app:cornerRadius="10dp" />
+
+    <Button
+        android:id="@+id/b_dx_huy"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/white"
+        android:minWidth="0dp"
+        android:minHeight="0dp"
+        android:padding="10dp"
+        android:text="Hủy bỏ"
+        android:textColor="@color/gray_600"
+        android:textSize="15sp"
+        app:cornerRadius="10dp" />
+
+</LinearLayout>

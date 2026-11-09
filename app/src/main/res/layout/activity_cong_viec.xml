@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/gray_50">
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:orientation="vertical"
+        android:padding="25dp"
+        app:layout_constraintBottom_toTopOf="@id/cv_navBar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="2">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Công việc"
+                    android:textColor="@color/gray_800"
+                    android:textSize="25sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Quản lý tất cả công việc của bạn"
+                    android:textColor="@color/gray_600"
+                    android:textSize="15sp" />
+            </LinearLayout>
+
+            <ImageButton
+                android:id="@+id/ib_cv_themCongViec"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="@drawable/card_rectangle_rounded"
+                android:backgroundTint="@color/blue_600"
+                android:contentDescription="Thêm công việc"
+                android:src="@drawable/ic_add"
+                app:tint="@color/white" />
+        </GridLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginVertical="15dp">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/tiet_cv_timKiemCongViec"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/card_rectangle_rounded"
+                android:backgroundTint="@color/white"
+                android:hint="Tìm kiếm công việc"
+                android:textColor="@color/gray_600"
+                android:textSize="15sp" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Danh sách công việc"
+                android:textColor="@color/gray_800"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tv_cv_tongCongViec"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="00 công việc"
+                android:textColor="@color/gray_600"
+                android:textSize="15sp" />
+        </LinearLayout>
+
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:scrollbars="none">
+
+            <RadioGroup
+                android:id="@+id/rg_cv_locTrangThai"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <RadioButton
+                    android:id="@+id/rb_cv_phanLoaiTatCa"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginRight="5dp"
+                    android:background="@drawable/btn_rectangle_blue"
+                    android:button="@null"
+                    android:paddingHorizontal="10dp"
+                    android:text="Tất cả"
+                    android:textAlignment="center"
+                    android:textColor="@color/blue_50"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:checked="true" />
+
+                <RadioButton
+                    android:id="@+id/rb_cv_phanLoaiChuaThucHien"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginRight="5dp"
+                    android:background="@drawable/btn_rectangle_blue"
+                    android:button="@null"
+                    android:paddingHorizontal="10dp"
+                    android:text="Chưa thực hiện"
+                    android:textAlignment="center"
+                    android:textColor="@color/blue_600"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+
+                <RadioButton
+                    android:id="@+id/rb_cv_phanLoaiDangThucHien"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginRight="5dp"
+                    android:background="@drawable/btn_rectangle_amber"
+                    android:button="@null"
+                    android:paddingHorizontal="10dp"
+                    android:text="Đang thực hiện"
+                    android:textAlignment="center"
+                    android:textColor="@color/amber_600"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+
+                <RadioButton
+                    android:id="@+id/rb_cv_phanLoaiDaHoanThanh"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginRight="5dp"
+                    android:background="@drawable/btn_rectangle_green"
+                    android:button="@null"
+                    android:paddingHorizontal="10dp"
+                    android:text="Đã hoàn thành"
+                    android:textAlignment="center"
+                    android:textColor="@color/green_600"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+
+                <RadioButton
+                    android:id="@+id/rb_cv_phanLoaiQuaHan"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/btn_rectangle_red"
+                    android:button="@null"
+                    android:paddingHorizontal="10dp"
+                    android:text="Quá hạn"
+                    android:textAlignment="center"
+                    android:textColor="@color/red_600"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+
+            </RadioGroup>
+
+        </HorizontalScrollView>
+
+        <ListView
+            android:id="@+id/lv_cv_danhSachCongViec"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:divider="@color/transparent"
+            android:dividerHeight="5dp" />
+
+        <TextView
+            android:id="@+id/tv_cv_khongCoCongViec"
+            android:visibility="gone"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Không có công việc"
+            android:textSize="20sp"
+            android:textColor="@color/gray_400"/>
+    </LinearLayout>
+
+    <GridLayout
+        android:id="@+id/cv_navBar"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/mb_cv_trangChu"
+            android:layout_height="match_parent"
+            android:layout_columnWeight="1"
+            android:backgroundTint="@color/transparent"
+            android:text="Trang chủ"
+            android:textColor="@color/blue_600"
+            app:cornerRadius="0dp"
+            app:icon="@drawable/ic_button_home"
+            app:iconGravity="textStart"
+            app:iconTint="@color/blue_600" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/mb_cv_trangCongViec"
+            android:layout_height="match_parent"
+            android:layout_columnWeight="1"
+            android:backgroundTint="@color/blue_600"
+            android:text="Công việc"
+            android:textColor="@color/blue_50"
+            app:cornerRadius="0dp"
+            app:icon="@drawable/ic_button_list_task"
+            app:iconGravity="textStart"
+            app:iconTint="@color/blue_50" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/mb_cv_trangCaiDat"
+            android:layout_height="match_parent"
+            android:layout_columnWeight="1"
+            android:backgroundTint="@color/transparent"
+            android:text="Cài đặt"
+            android:textColor="@color/blue_600"
+            app:cornerRadius="0dp"
+            app:icon="@drawable/ic_button_setting"
+            app:iconGravity="textStart"
+            app:iconTint="@color/blue_600" />
+    </GridLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

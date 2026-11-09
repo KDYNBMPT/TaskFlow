@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Trạng thái khi được Focus (Người dùng đang gõ) -->
+    <item android:state_focused="true">
+        <shape android:shape="rectangle">
+            <!-- Màu nền bên trong -->
+            <solid android:color="@color/white" />
+            <corners android:radius="10dp" />
+        </shape>
+    </item>
+
+    <!-- Trạng thái khi bị báo lỗi (Error) -->
+    <item android:state_activated="false">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/white" />
+            <stroke android:width="2dp" android:color="@color/red_600" />
+            <corners android:radius="10dp" />
+        </shape>
+    </item>
+
+    <!-- Trạng thái mặc định bình thường -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/white" />
+            <corners android:radius="10dp" />
+        </shape>
+    </item>
+
+</selector>

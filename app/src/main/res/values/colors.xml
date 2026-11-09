@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Basic colors -->
+    <color name="transparent">#00000000</color>
+    <color name="white">#ffffff</color>
+    <color name="black">#000000</color>
+    <color name="background">#F8FAFC</color>
+
+    <!-- Tailwind CSS Colors -->
+    <color name="red_50">#fef2f2</color>
+    <color name="red_100">#ffe2e2</color>
+    <color name="red_200">#ffc9c9</color>
+    <color name="red_300">#ffa2a2</color>
+    <color name="red_400">#ff6467</color>
+    <color name="red_500">#fb2c36</color>
+    <color name="red_600">#e7000b</color>
+    <color name="red_700">#c10007</color>
+    <color name="red_800">#9f0712</color>
+    <color name="red_900">#82181a</color>
+    <color name="red_950">#460809</color>
+
+    <color name="amber_50">#fffbeb</color>
+    <color name="amber_100">#fef3c6</color>
+    <color name="amber_200">#fee685</color>
+    <color name="amber_300">#ffd230</color>
+    <color name="amber_400">#ffb900</color>
+    <color name="amber_500">#fe9a00</color>
+    <color name="amber_600">#e17100</color>
+    <color name="amber_700">#bb4d00</color>
+    <color name="amber_800">#973c00</color>
+    <color name="amber_900">#7b3306</color>
+    <color name="amber_950">#461901</color>
+
+    <color name="green_50">#f0fdf4</color>
+    <color name="green_100">#dcfce7</color>
+    <color name="green_200">#b9f8cf</color>
+    <color name="green_300">#7bf1a8</color>
+    <color name="green_400">#05df72</color>
+    <color name="green_500">#00c950</color>
+    <color name="green_600">#00a63e</color>
+    <color name="green_700">#008236</color>
+    <color name="green_800">#016630</color>
+    <color name="green_900">#0d542b</color>
+    <color name="green_950">#032e15</color>
+
+    <color name="blue_50">#eff6ff</color>
+    <color name="blue_100">#dbeafe</color>
+    <color name="blue_200">#bedbff</color>
+    <color name="blue_300">#8ec5ff</color>
+    <color name="blue_400">#51a2ff</color>
+    <color name="blue_500">#2b7fff</color>
+    <color name="blue_600">#155dfc</color>
+    <color name="blue_700">#1447e6</color>
+    <color name="blue_800">#193cb8</color>
+    <color name="blue_900">#1c398e</color>
+    <color name="blue_950">#162456</color>
+
+    <color name="gray_50">#f9fafb</color>
+    <color name="gray_100">#f3f4f6</color>
+    <color name="gray_200">#e5e7eb</color>
+    <color name="gray_300">#d1d5dc</color>
+    <color name="gray_400">#99a1af</color>
+    <color name="gray_500">#6a7282</color>
+    <color name="gray_600">#4a5565</color>
+    <color name="gray_700">#364153</color>
+    <color name="gray_800">#1e2939</color>
+    <color name="gray_900">#101828</color>
+    <color name="gray_950">#030712</color>
+</resources>
