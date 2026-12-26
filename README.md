@@ -121,4 +121,4 @@ com.example.project_quanlycongvieccanhan
 ```
 
 ---
-*Báo cáo dự án Quản lý công việc cá nhân - Android Studio Project.*
+*\[Android Studio Project\] Bài báo cáo dự án ứng dụng quản lý công việc cá nhân (TaskFlow) cho môn Lập trình thiết bị di động.*
