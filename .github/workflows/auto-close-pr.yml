@@ -1,0 +1,30 @@
+name: Auto Close Pull Requests
+
+on:
+  pull_request_target:
+    types: [opened, reopened]
+
+permissions:
+  pull-requests: write
+
+jobs:
+  close-pr:
+    runs-on: ubuntu-latest
+    if: github.actor != github.repository_owner
+    steps:
+      - name: Close PR with a message
+        uses: actions/github-script@v7
+        with:
+          script: |
+            await github.rest.issues.createComment({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              body: 'Cảm ơn bạn đã quan tâm, nhưng repository này chỉ dùng để lưu trữ/chia sẻ công khai và không nhận đóng góp (Pull Request).'
+            });
+            await github.rest.pulls.update({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              pull_number: context.issue.number,
+              state: 'closed'
+            });
